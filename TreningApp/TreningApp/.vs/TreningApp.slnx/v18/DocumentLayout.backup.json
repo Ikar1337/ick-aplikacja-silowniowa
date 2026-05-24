@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\models\\dashboardmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\models\\dashboardmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\database\\databasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\database\\databasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\models\\calenderday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\models\\calenderday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\models\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\models\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\models\\workouthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\models\\workouthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\models\\workoutplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\models\\workoutplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\models\\workoutschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\models\\workoutschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\exercisedetailswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\exercisedetailswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\exercisedetailswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\exercisedetailswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\treningapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\treningapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|c:\\users\\ikar\\source\\repos\\treningapp\\treningapp\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C099A9-F134-A003-143F-2AF58CC14EE9}|TreningApp\\TreningApp.csproj|solutionrelative:treningapp\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardModels.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\DashboardModels.cs",
+              "RelativeDocumentMoniker": "TreningApp\\Models\\DashboardModels.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\DashboardModels.cs",
+              "RelativeToolTip": "TreningApp\\Models\\DashboardModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T20:35:51.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseManager.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Database\\DatabaseManager.cs",
+              "RelativeDocumentMoniker": "TreningApp\\Database\\DatabaseManager.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Database\\DatabaseManager.cs",
+              "RelativeToolTip": "TreningApp\\Database\\DatabaseManager.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAA/wJoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:34:54.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TreningApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TreningApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAApwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:27:39.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalenderDay.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\CalenderDay.cs",
+              "RelativeDocumentMoniker": "TreningApp\\Models\\CalenderDay.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\CalenderDay.cs",
+              "RelativeToolTip": "TreningApp\\Models\\CalenderDay.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T21:39:51.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TreningApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\MainWindow.xaml",
+              "RelativeToolTip": "TreningApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T16:27:44.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Exercise.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\Exercise.cs",
+              "RelativeDocumentMoniker": "TreningApp\\Models\\Exercise.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\Exercise.cs",
+              "RelativeToolTip": "TreningApp\\Models\\Exercise.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:42:05.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WorkoutHistory.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\WorkoutHistory.cs",
+              "RelativeDocumentMoniker": "TreningApp\\Models\\WorkoutHistory.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\WorkoutHistory.cs",
+              "RelativeToolTip": "TreningApp\\Models\\WorkoutHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:51:25.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkoutPlan.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\WorkoutPlan.cs",
+              "RelativeDocumentMoniker": "TreningApp\\Models\\WorkoutPlan.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\WorkoutPlan.cs",
+              "RelativeToolTip": "TreningApp\\Models\\WorkoutPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:45:06.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WorkoutSchedule.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\WorkoutSchedule.cs",
+              "RelativeDocumentMoniker": "TreningApp\\Models\\WorkoutSchedule.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\Models\\WorkoutSchedule.cs",
+              "RelativeToolTip": "TreningApp\\Models\\WorkoutSchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:50:35.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "TreningApp\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\LoginWindow.xaml",
+              "RelativeToolTip": "TreningApp\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T16:39:09.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExerciseDetailsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\ExerciseDetailsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TreningApp\\ExerciseDetailsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\ExerciseDetailsWindow.xaml.cs",
+              "RelativeToolTip": "TreningApp\\ExerciseDetailsWindow.xaml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAkwGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:57:44.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExerciseDetailsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\ExerciseDetailsWindow.xaml",
+              "RelativeDocumentMoniker": "TreningApp\\ExerciseDetailsWindow.xaml",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\ExerciseDetailsWindow.xaml",
+              "RelativeToolTip": "TreningApp\\ExerciseDetailsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T19:54:45.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\App.xaml",
+              "RelativeDocumentMoniker": "TreningApp\\App.xaml",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\App.xaml",
+              "RelativeToolTip": "TreningApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T16:41:06.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TreningApp.csproj",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\TreningApp.csproj",
+              "RelativeDocumentMoniker": "TreningApp\\TreningApp.csproj",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\TreningApp.csproj",
+              "RelativeToolTip": "TreningApp\\TreningApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-17T16:34:08.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "TreningApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\App.xaml.cs",
+              "RelativeToolTip": "TreningApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:35:23.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TreningApp\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Ikar\\source\\repos\\TreningApp\\TreningApp\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "TreningApp\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:40:23.989Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
